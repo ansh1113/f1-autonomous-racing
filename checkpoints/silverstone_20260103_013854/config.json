@@ -1,0 +1,21 @@
+{
+  "track": "silverstone",
+  "year": 2023,
+  "timesteps": 1000000,
+  "n_envs": 4,
+  "seed": 42,
+  "lr": 5e-05,
+  "n_steps": 1024,
+  "batch_size": 64,
+  "n_epochs": 5,
+  "use_cbf": false,
+  "checkpoint": "checkpoints/imitation_pretrain.pt",
+  "save_dir": "checkpoints",
+  "save_interval": 50,
+  "eval_only": false,
+  "eval_episodes": 10,
+  "render": false,
+  "log_dir": "logs",
+  "log_interval": 10,
+  "verbose": 1
+}

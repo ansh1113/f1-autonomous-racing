@@ -1,0 +1,29 @@
+# F1 Autonomous Racing - Dependencies
+# Install with: pip install -r requirements.txt --break-system-packages
+
+# Core simulation
+mujoco>=3.0.0
+gymnasium>=0.29.0
+
+# Machine learning (CPU-optimized)
+torch>=2.0.0
+numpy>=1.24.0
+
+# Track data
+fastf1>=3.0.0
+
+# Scientific computing
+scipy>=1.10.0
+
+# Safety optimization (CBF QP solver)
+cvxpy>=1.4.0
+osqp>=0.6.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Optional: Dashboard
+# streamlit>=1.30.0
+
+# Development
+tqdm>=4.65.0
